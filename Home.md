@@ -1,11 +1,13 @@
 TODO:  
 
 **Heroes**  
-1. ~~Skills~~ - done   
-2. Effects  
-3. Items    
-4. Stats    
-6. Features  
-7. Rework dying 
-***
+  1. ~~Skills~~ - done   
+  1. Effects  
+  1. Stress  
+  1. Humanity  
+  1. Items    
+  1. Stats    
+  1. Features  
+  1. Rework dying 
+***  
 **Dungeon**
