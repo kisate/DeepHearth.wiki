@@ -1,8 +1,6 @@
 TODO:  
 
-**Heroes**  
-  1. HeroConstructors
-  1. ~~Skills~~ - done   
+**Heroes**     
   1. Effects  
   1. Stress  
   1. Humanity  
